@@ -120,6 +120,7 @@ GitHub: https://github.com/tw-yuan/NodeJS-NetToolsBot
 - TWNOG Talent Development Program - 2026 Fellow, 2026.
 - International ICT Innovative Services Awards 2026 (InnoServe 2026) - First Place, Information Security Application Category, 2026.
 - Ministry of Education Cybersecurity Talent Development Project - AIS3 EOF 2027 Qual - 5th place.
+- National Ilan University 2026 CTF Security Attack and Defense Capture-the-Flag Competition - Champion, 2026.
 - National Ilan University 2025 CTF Security Attack and Defense Capture-the-Flag Competition - Champion, 2025.
 - 2023 T-Cat Cup National Cybersecurity Basic Practical Skills Competition - Excellent Award, 2023.
 - Ministry of Education Cybersecurity Talent Development Project - MyFirstCTF 2022, participant.

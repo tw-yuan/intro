@@ -331,7 +331,7 @@
       "description": "",
       "url": "",
       "is_featured": true,
-      "featured_rank": 3,
+      "featured_rank": 4,
       "show_when_collapsed": true
     },
     {
@@ -370,6 +370,25 @@
       "url": "",
       "is_featured": true,
       "featured_rank": 2,
+      "show_when_collapsed": true
+    },
+    {
+      "sort_order": 4017,
+      "id": "competition-017",
+      "section": "competition",
+      "display_group": "比賽經歷",
+      "expand_group": "competition",
+      "title": "宜蘭大學 2026 CTF 資安攻防搶旗競賽",
+      "organization": "",
+      "role": "冠軍",
+      "start_date": "",
+      "end_date": "",
+      "date_label": "",
+      "year_sort": 2026,
+      "description": "",
+      "url": "",
+      "is_featured": true,
+      "featured_rank": 3,
       "show_when_collapsed": true
     },
     {
