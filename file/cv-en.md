@@ -41,9 +41,9 @@ Student, network technology enthusiast, and network engineer from Taiwan with ex
 - Assist with network architecture improvements, network troubleshooting, and operations tooling.
 - Work across infrastructure, network operations, process automation, and operations workflow tooling.
 
-### National Ilan University, Network Division - Student Penetration Tester
+### National Ilan University, Information Network Division - Student Penetration Tester
 
-2026/11 - Present
+2026/06 - Present
 
 - Help the university conduct penetration testing of its information systems.
 - Document identified security issues and report them to the responsible units to help strengthen campus system security.
@@ -118,6 +118,7 @@ GitHub: https://github.com/tw-yuan/NodeJS-NetToolsBot
 ## Awards
 
 - TWNOG Talent Development Program - 2026 Fellow, 2026.
+- International ICT Innovative Services Awards 2026 (InnoServe 2026) - First Place, Information Security Application Category, 2026.
 - Ministry of Education Cybersecurity Talent Development Project - AIS3 EOF 2027 Qual - 5th place.
 - National Ilan University 2025 CTF Security Attack and Defense Capture-the-Flag Competition - Champion, 2025.
 - 2023 T-Cat Cup National Cybersecurity Basic Practical Skills Competition - Excellent Award, 2023.
