@@ -118,6 +118,7 @@ GitHub: https://github.com/tw-yuan/NodeJS-NetToolsBot
 ## 獎項
 
 - TWNOG 人才培育計劃 - 2026 Fellow，2026。
+- 教育部資通安全人才培育計畫 - AIS3 EOF 2027 Qual - 第五名。
 - 宜蘭大學 2025 CTF 資安攻防搶旗競賽 - 冠軍，2025。
 - 2023 T 貓盃全國資安基礎實務能力競賽 - 特優，2023。
 - 教育部資通安全人才培育計畫 - MyFirstCTF 2022，參賽。

@@ -331,7 +331,7 @@
       "description": "",
       "url": "",
       "is_featured": true,
-      "featured_rank": 2,
+      "featured_rank": 3,
       "show_when_collapsed": true
     },
     {
@@ -351,6 +351,25 @@
       "url": "",
       "is_featured": true,
       "featured_rank": 1,
+      "show_when_collapsed": true
+    },
+    {
+      "sort_order": 4016,
+      "id": "competition-016",
+      "section": "competition",
+      "display_group": "比賽經歷",
+      "expand_group": "competition",
+      "title": "教育部資通安全人才培育計畫 - AIS3 EOF 2027 Qual",
+      "organization": "",
+      "role": "第五名",
+      "start_date": "",
+      "end_date": "",
+      "date_label": "",
+      "year_sort": 2027,
+      "description": "",
+      "url": "",
+      "is_featured": true,
+      "featured_rank": 2,
       "show_when_collapsed": true
     },
     {
