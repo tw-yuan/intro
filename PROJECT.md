@@ -26,6 +26,7 @@ Visitor / Crawler
 Static hosting for yuan-tw.net
        |
        +-- index.html
+       +-- peering.html
        +-- assets/css/site.css
        +-- assets/js/site.js
        +-- data/experiences.json
@@ -133,6 +134,7 @@ Static hosting serves files
 | --- | --- |
 | `/` | 個人網站首頁 |
 | `/index.html` | 首頁原始 HTML |
+| `/peering` | AS216432 peering policy（`peering.html`） |
 | `/assets/css/site.css` | 網站樣式 |
 | `/assets/js/site.js` | 經歷資料渲染與展開互動 |
 | `/data/experiences.json` | 前端讀取的經歷資料 |
@@ -189,7 +191,7 @@ pdftotext -layout file/cv-en.pdf /tmp/cv-en.txt
 
 ### 維持純靜態
 
-個人網站目前是單頁 profile，內容更新頻率低，不需要資料庫或後端。純靜態架構能降低攻擊面、維護成本與部署複雜度。
+個人網站目前只有首頁與 peering policy 兩頁，內容更新頻率低，不需要資料庫或後端。純靜態架構能降低攻擊面、維護成本與部署複雜度。
 
 ### 移除前端框架依賴
 

@@ -2,7 +2,7 @@
 
 Official website: https://yuan-tw.net/
 Language: Traditional Chinese, Taiwan usage.
-Last updated: 2026-12-26.
+Last updated: 2027-01-02.
 
 ## Summary
 
@@ -101,10 +101,12 @@ Yuan is open to conversations about roles related to network engineering, infras
 - Email: me@yuan-tw.net
 - NCSE Network: https://ncse.tw/
 - Looking Glass: https://lg.yuan-tw.net/
+- AS216432 peering policy (open): https://yuan-tw.net/peering
 
 ## Site Files for Crawlers
 
 - HTML profile page: https://yuan-tw.net/
+- AS216432 peering policy page: https://yuan-tw.net/peering
 - Structured experience data: https://yuan-tw.net/data/experiences.json
 - AI-readable summary: https://yuan-tw.net/llms.txt
 - Sitemap: https://yuan-tw.net/sitemap.xml

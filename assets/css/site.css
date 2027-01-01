@@ -284,6 +284,22 @@ h3 {
   align-items: stretch;
 }
 
+.facts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.5rem 1.5rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.facts dt {
+  color: var(--muted);
+}
+
+.facts dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
 .info-card {
   border: 1px solid var(--subtle);
   border-radius: var(--radius);

@@ -20,7 +20,8 @@
 
 ## 重要檔案
 
-- `index.html`：唯一主要頁面，包含語意 HTML、SEO metadata、Open Graph、JSON-LD
+- `index.html`：首頁，包含語意 HTML、SEO metadata、Open Graph、JSON-LD
+- `peering.html`：AS216432 peering policy，正式網址為 `/peering`；內容需與 PeeringDB 一致
 - `assets/css/site.css`：所有網站樣式與 RWD 規則
 - `assets/js/site.js`：讀取 `data/experiences.json`，渲染工作經歷、活動經歷與展開互動
 - `data/experiences.json`：前端使用的經歷資料來源
@@ -76,6 +77,7 @@ python3 -m http.server 8080
 並確認：
 
 - `/` 可正常載入
+- `/peering.html` 可正常載入（本機 `http.server` 沒有 `/peering` 這個網址）
 - `/assets/css/site.css` 可正常載入
 - `/assets/js/site.js` 可正常載入
 - `/data/experiences.json` 可正常載入

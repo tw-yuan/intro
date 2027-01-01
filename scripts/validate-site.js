@@ -3,6 +3,7 @@ const vm = require("vm");
 
 const requiredFiles = [
   "index.html",
+  "peering.html",
   "assets/css/site.css",
   "assets/js/site.js",
   "data/experiences.json",
@@ -121,7 +122,7 @@ function validateCrawlerFiles() {
 
 function main() {
   validateFilesExist();
-  validateNoForbiddenPublicTerms(["index.html", "assets/js/site.js", "data/experiences.json", "llms.txt"]);
+  validateNoForbiddenPublicTerms(["index.html", "peering.html", "assets/js/site.js", "data/experiences.json", "llms.txt"]);
   const data = parseJsonFile("data/experiences.json");
   validateExperiences(data);
   validateHtml();

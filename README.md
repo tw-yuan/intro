@@ -22,6 +22,7 @@ python3 -m http.server 8080
 ## 主要檔案
 
 - `index.html`：首頁與結構化資料
+- `peering.html`：AS216432 peering policy（`/peering`）
 - `assets/css/site.css`：網站樣式與 RWD
 - `assets/js/site.js`：讀取 JSON 並渲染工作經歷、活動經歷與展開互動
 - `data/experiences.json`：前端實際讀取的經歷資料
