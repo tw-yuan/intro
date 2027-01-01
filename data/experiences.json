@@ -88,6 +88,25 @@
       "show_when_collapsed": true
     },
     {
+      "sort_order": 2003,
+      "id": "honor-003",
+      "section": "honor",
+      "display_group": "獎項、證照與榮譽",
+      "expand_group": "honor",
+      "title": "二等業餘無線電人員執照",
+      "organization": "",
+      "role": "呼號 BX5ACN",
+      "start_date": "",
+      "end_date": "",
+      "date_label": "",
+      "year_sort": "",
+      "description": "",
+      "url": "",
+      "is_featured": true,
+      "featured_rank": 2,
+      "show_when_collapsed": true
+    },
+    {
       "sort_order": 3003,
       "id": "work-003",
       "section": "work",

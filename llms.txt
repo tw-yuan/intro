@@ -80,6 +80,10 @@ Yuan is open to conversations about roles related to network engineering, infras
 - bgpq3 Web API: API wrapper for BGP prefix-list and routing automation workflows.
 - NetToolsBot: Discord bot for network diagnostics and network testing.
 
+## Licenses
+
+- Class 2 amateur operator license (二等業餘無線電人員執照), Taiwan. Call sign: BX5ACN.
+
 ## Representative Community and Education Work
 
 - SCINT 北臺灣學生資訊社群: co-founder and security project lead.

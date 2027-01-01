@@ -130,6 +130,10 @@ GitHub: https://github.com/tw-yuan/NodeJS-NetToolsBot
 - 教育部資通安全人才培育計畫 - AIS3 EOF 2024，參賽。
 - 第九屆國立成功大學暑期高中生程式設計邀請賽，參賽。
 
+## 證照
+
+- 二等業餘無線電人員執照，呼號 BX5ACN。
+
 ## 訓練
 
 - AIS3 好厲駭第十屆高階培訓，進行中。

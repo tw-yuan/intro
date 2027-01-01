@@ -130,6 +130,10 @@ GitHub: https://github.com/tw-yuan/NodeJS-NetToolsBot
 - Ministry of Education Cybersecurity Talent Development Project - AIS3 EOF 2024, participant.
 - 9th National Cheng Kung University Summer High School Programming Invitational, participant.
 
+## Licenses
+
+- Class 2 Amateur Operator License, Taiwan - call sign BX5ACN.
+
 ## Training
 
 - AIS3 Advanced Training, 10th cohort - ongoing.
