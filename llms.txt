@@ -11,6 +11,7 @@ Yuan is a student, network technology enthusiast, and network engineer from Taiw
 ## Current Roles
 
 - Founder at NCSE Network, since June 2022.
+- Operator of AS216432 (Yuan Network), a personal autonomous system with an open peering policy.
 - Network Engineer at 諾科雲有限公司, since October 2025.
 - Student helping with penetration testing at the Information Network Division (資訊網路組), National Ilan University, since June 2026.
 - Student in the Department of Computer Science and Information Engineering at National Ilan University, since 2024.
