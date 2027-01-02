@@ -71,9 +71,10 @@
 
   <footer class="site-footer">
     <div class="layout footer-layout">
-      <p>Yuan © 2027</p>
+      <p>Yuan © <span id="copyright-year">2027</span></p>
       <p><a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a> · Made in Taiwan</p>
     </div>
   </footer>
+  <script>document.getElementById("copyright-year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
